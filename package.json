@@ -1,0 +1,19 @@
+{
+  "name": "radha-malware-projects",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Screenshot.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^38.1.2"
+  },
+  "dependencies": {
+    "node-webcam": "^0.8.2",
+    "temp": "^0.9.4"
+  }
+}
